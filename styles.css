@@ -1,0 +1,22 @@
+body{
+padding-top: 100px;
+
+}
+.container{
+    margin: auto;
+    width: 300px;
+    border: 2px solid black;
+    padding: 15px;
+    border-radius: 5px;
+}
+.weight{
+    padding: 10px;
+    
+}
+.height{
+    padding: 10px;
+
+}
+.btn{
+   padding: 10px;
+}
